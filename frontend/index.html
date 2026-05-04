@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quote Generator</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 42rem;
+        margin: 3rem auto;
+        padding: 0 1rem;
+        line-height: 1.5;
+      }
+
+      button {
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+
+      #quote {
+        margin-top: 1.5rem;
+        font-size: 1.5rem;
+      }
+
+      #status {
+        margin-top: 1rem;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Quote Generator</h1>
+    <p>This frontend fetches quotes from a backend.</p>
+    <button id="newQuote">New quote</button>
+    <div id="quote">Click the button to fetch a quote.</div>
+    <div id="status"></div>
+
+    <script src="./config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
